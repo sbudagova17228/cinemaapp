@@ -3,9 +3,9 @@ namespace CinemaApp.DAL.Models;
 public enum AgeLimit
 {
     All = 0,
-    age6= 6,
-    age12= 12,
-    age16= 16,
-    age18=18,
+    Age6 = 6,
+    Age12 = 12,
+    Age16 = 16,
+    Age18 = 18,
 
 }

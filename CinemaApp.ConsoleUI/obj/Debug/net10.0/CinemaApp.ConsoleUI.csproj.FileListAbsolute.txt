@@ -3,3 +3,17 @@
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.AssemblyInfoInputs.cache
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.AssemblyInfo.cs
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.csproj.CoreCompileInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.sourcelink.json
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.ConsoleUI
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.ConsoleUI.deps.json
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.ConsoleUI.runtimeconfig.json
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.ConsoleUI.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.ConsoleUI.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.BLL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/bin/Debug/net10.0/CinemaApp.BLL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaAp.DA683985.Up2Date
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/refint/CinemaApp.ConsoleUI.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.genruntimeconfig.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/ref/CinemaApp.ConsoleUI.dll

@@ -13,3 +13,4 @@
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/refint/CinemaApp.BLL.dll
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.pdb
 /Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/ref/CinemaApp.BLL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.sourcelink.json

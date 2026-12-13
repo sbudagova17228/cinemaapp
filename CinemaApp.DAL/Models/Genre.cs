@@ -4,7 +4,7 @@ public enum Genre
 {
     Dram,
     Komediya,
-    Cizgi_film,
+    CizgiFilm,
     Thriller,
     Fantastika,
 
