@@ -1,0 +1,5 @@
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.csproj.AssemblyReference.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.AssemblyInfoInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.AssemblyInfo.cs
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.ConsoleUI/obj/Debug/net10.0/CinemaApp.ConsoleUI.csproj.CoreCompileInputs.cache

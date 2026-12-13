@@ -1,0 +1,15 @@
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/bin/Debug/net10.0/CinemaApp.BLL.deps.json
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/bin/Debug/net10.0/CinemaApp.BLL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/bin/Debug/net10.0/CinemaApp.BLL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/bin/Debug/net10.0/CinemaApp.DAL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/bin/Debug/net10.0/CinemaApp.DAL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.csproj.AssemblyReference.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.AssemblyInfoInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.AssemblyInfo.cs
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.csproj.CoreCompileInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaAp.6B6696EA.Up2Date
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/refint/CinemaApp.BLL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/CinemaApp.BLL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.BLL/obj/Debug/net10.0/ref/CinemaApp.BLL.dll

@@ -1,0 +1,11 @@
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/bin/Debug/net10.0/CinemaApp.DAL.deps.json
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/bin/Debug/net10.0/CinemaApp.DAL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/bin/Debug/net10.0/CinemaApp.DAL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.AssemblyInfoInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.AssemblyInfo.cs
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.csproj.CoreCompileInputs.cache
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/refint/CinemaApp.DAL.dll
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/CinemaApp.DAL.pdb
+/Users/sofibd8888icloud.com/Desktop/CinemaApp/CinemaApp.DAL/obj/Debug/net10.0/ref/CinemaApp.DAL.dll
