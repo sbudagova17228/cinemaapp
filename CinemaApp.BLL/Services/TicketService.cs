@@ -10,7 +10,7 @@ public class TicketService
     private readonly IRepository<Session> _sessionRepository;
     private readonly IRepository<Movie> _movieRepository;
 
-    public TicketService(
+    internal TicketService(
         IRepository<Ticket> ticketRepository,
         IRepository<Session> sessionRepository,
         IRepository<Movie> movieRepository)

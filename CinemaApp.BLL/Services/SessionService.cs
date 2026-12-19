@@ -10,7 +10,7 @@ public class SessionService
     private readonly IRepository<Movie> _movieRepository;
     private readonly IRepository<Ticket> _ticketRepository;
 
-    public SessionService(
+    internal SessionService(
         IRepository<Session> sessionRepository,
         IRepository<Movie> movieRepository,
         IRepository<Ticket> ticketRepository)
@@ -29,7 +29,7 @@ public class SessionService
             result.Add(ToDto(session));
         }
 
-        return result;
+        return result.OrderBy(session => session.StartTime).ToList();
     }
 
     public List<SessionDto> GetTodaySessions()
@@ -177,7 +177,9 @@ public class SessionService
             Hall = (int)session.Hall,
             StartTime = session.StartTime,
             EndTime = CalculateEndTime(session.StartTime, movie),
-            Price = session.Price
+            Price = session.Price,
+            SoldCount = _ticketRepository.GetAll()
+            .Count(ticket => ticket.SessionId == session.Id)
         };
     }
 
@@ -197,7 +199,6 @@ public class SessionService
         DateTime startTime,
         Movie movie)
     {
-        // The session occupies its hall for the movie and 15 minutes of cleaning.
         return startTime.AddMinutes(movie.DurationMinutes + 15);
     }
 }

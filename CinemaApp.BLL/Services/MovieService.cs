@@ -7,7 +7,7 @@ public class MovieService
     private readonly IRepository<Movie> _movieRepository;
     private readonly IRepository<Session> _sessionRepository;
 
-    public MovieService(
+    internal MovieService(
         IRepository<Movie> movieRepository,
         IRepository<Session> sessionRepository)
     {

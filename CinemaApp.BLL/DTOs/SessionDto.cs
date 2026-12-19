@@ -9,4 +9,5 @@ public class SessionDto
     public int Hall { get; set; }
     public DateTime StartTime { get; set; }
     public decimal Price { get; set; }
+    public int SoldCount { get; set; }
 }
