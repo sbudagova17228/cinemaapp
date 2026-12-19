@@ -93,7 +93,7 @@ public static class MoviesUI
         CinemaTheme.ShowHeader("Add Movie");
 
         string title = CinemaTheme.AskText("Title");
-        string genre = CinemaTheme.AskText("Genre (must match your Genre enum)");
+        string genre = CinemaTheme.AskText("Genre");
         int duration = CinemaTheme.AskInt("Duration (30-300 min)");
         int ageLimit = CinemaTheme.AskInt("Age limit (0, 6, 12, 16, 18)");
 
