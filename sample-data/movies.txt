@@ -8,3 +8,4 @@
 8|Insidious: Out of the Further|Horror|106|16
 9|Jumanji: Open World|Comedy|122|12
 10|Wildwood|Animation|131|6
+11|Alice in Borderland|Action, SciFi|200|16
