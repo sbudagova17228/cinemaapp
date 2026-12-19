@@ -29,3 +29,4 @@ The solution (`CinemaApp.slnx`) strictly follows N-tier separation:
 2. Run the console app from the repository root:
    ```bash
    dotnet run --project CinemaApp.ConsoleUI
+

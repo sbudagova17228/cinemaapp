@@ -109,7 +109,7 @@ public class MovieService
                 existingMovie.Id == movieIdToIgnore.Value;
 
             bool titleAlreadyExists = string.Equals(
-                existingMovie.Title,
+                existingMovie.Title.Trim(),
                 title,
                 StringComparison.OrdinalIgnoreCase);
 
@@ -130,7 +130,7 @@ public class MovieService
                 "Age limit must be 0, 6, 12, 16, or 18.");
 
         if (string.IsNullOrWhiteSpace(movieDto.Genre))
-        throw new ArgumentException("Movie genre cannot be empty.");
+            throw new ArgumentException("Movie genre cannot be empty.");
     }
 
     private static MovieDto ToDto(Movie movie)

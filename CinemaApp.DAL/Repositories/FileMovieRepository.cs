@@ -50,7 +50,7 @@ public class FileMovieRepository : TextFileRepository<Movie>
         return new Movie
         {
             Id = id,
-            Title = fields[1],
+            Title = fields[1].Trim(),
             Genre = genre,
             DurationMinutes = duration,
             AgeLimit = (AgeLimit)ageNumber
