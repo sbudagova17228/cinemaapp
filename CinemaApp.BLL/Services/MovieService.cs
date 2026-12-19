@@ -129,8 +129,8 @@ public class MovieService
             throw new ArgumentException(
                 "Age limit must be 0, 6, 12, 16, or 18.");
 
-        // Check that the DTO's genre text is a declared Genre enum member.
-        _ = ParseGenre(movieDto.Genre);
+        if (string.IsNullOrWhiteSpace(movieDto.Genre))
+        throw new ArgumentException("Movie genre cannot be empty.");
     }
 
     private static MovieDto ToDto(Movie movie)
@@ -139,7 +139,7 @@ public class MovieService
         {
             Id = movie.Id,
             Title = movie.Title,
-            Genre = movie.Genre.ToString(),
+            Genre = movie.Genre,
             DurationMinutes = movie.DurationMinutes,
             AgeLimit = (int)movie.AgeLimit
         };
@@ -151,23 +151,10 @@ public class MovieService
         {
             Id = movieDto.Id,
             Title = movieDto.Title.Trim(),
-            Genre = ParseGenre(movieDto.Genre),
+            Genre = movieDto.Genre.Trim(),
             DurationMinutes = movieDto.DurationMinutes,
             AgeLimit = (AgeLimit)movieDto.AgeLimit
         };
     }
 
-    private static Genre ParseGenre(string genreName)
-    {
-        if (!Enum.TryParse(
-                genreName,
-                ignoreCase: true,
-                out Genre parsedGenre) ||
-            !Enum.IsDefined(typeof(Genre), parsedGenre))
-        {
-            throw new ArgumentException("Invalid movie genre.");
-        }
-
-        return parsedGenre;
-    }
 }

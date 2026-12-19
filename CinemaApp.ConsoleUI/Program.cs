@@ -1,23 +1,47 @@
-namespace CinemaApp.ConsoleUI;
+using CinemaApp.BLL;
+using CinemaApp.ConsoleUI;
+using Spectre.Console;
 
-public static class Program
+CinemaAppServices services = CinemaAppFactory.Create(StorageType.File);
+
+while (true)
 {
-    public static void Main()
+    CinemaTheme.ShowHeader("Main Lobby");
+
+    string choice = CinemaTheme.AskMenu(
+        "Choose a section (↑/↓ arrows and Enter):",
+        "1. Movies",
+        "2. Sessions",
+        "3. Ticket Box Office",
+        "4. Reports",
+        "0. Exit");
+
+    try
     {
-        Console.WriteLine("Cinema App");
-        Console.WriteLine("1. Exit");
-
-        while (true)
+        switch (choice[0])
         {
-            Console.Write("\nSelect an option: ");
-            var input = Console.ReadLine();
-
-            if (input == "1")
-            {
+            
+            case '1':
+                MoviesUI.ShowMenu(services);
+                break;
+            case '2':
+                SessionsUI.ShowMenu(services);
+                break;
+            case '3':
+                BoxOfficeUI.ShowMenu(services);
+                break;
+            case '4':
+                ReportsUI.ShowMenu(services);
+                break;
+            case '0':
+                AnsiConsole.MarkupLine("[bold black on gold1]  ★ Thanks for visiting Grand Circus Cinema! Goodnight! ★  [/]");
+                Console.ResetColor();
                 return;
-            }
-
-            Console.WriteLine("Unknown option. Please try again.");
         }
+    }
+    catch (ArgumentException ex)
+    {
+        CinemaTheme.ShowError(ex.Message);
+        CinemaTheme.Pause();
     }
 }

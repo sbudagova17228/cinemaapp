@@ -1,0 +1,10 @@
+1|Avengers: Doomsday|Action|150|12
+2|Dune: Part Three|SciFi|165|12
+3|Obsession|Horror|104|16
+4|Resident Evil|Horror|112|18
+5|Backrooms|Horror|108|16
+6|Scream 7|Horror|114|18
+7|28 Years Later: The Bone Temple|Horror|116|18
+8|Insidious: Out of the Further|Horror|106|16
+9|Jumanji: Open World|Comedy|122|12
+10|Wildwood|Animation|131|6

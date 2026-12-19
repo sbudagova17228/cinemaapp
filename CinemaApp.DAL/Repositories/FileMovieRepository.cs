@@ -21,7 +21,7 @@ public class FileMovieRepository : TextFileRepository<Movie>
         return string.Join("|",
             movie.Id.ToString(CultureInfo.InvariantCulture),
             movie.Title,
-            movie.Genre.ToString(),
+            movie.Genre,
             movie.DurationMinutes.ToString(CultureInfo.InvariantCulture),
             ((int)movie.AgeLimit).ToString(CultureInfo.InvariantCulture));
     }
@@ -37,8 +37,9 @@ public class FileMovieRepository : TextFileRepository<Movie>
         int duration = int.Parse(fields[3], CultureInfo.InvariantCulture);
         int ageNumber = int.Parse(fields[4], CultureInfo.InvariantCulture);
 
-        if (!Enum.TryParse(fields[2], true, out Genre genre) ||
-            !Enum.IsDefined(typeof(Genre), genre))
+        string genre = fields[2].Trim();
+
+        if (string.IsNullOrWhiteSpace(genre))
         {
             throw new FormatException("Invalid movie genre in movies.txt.");
         }
